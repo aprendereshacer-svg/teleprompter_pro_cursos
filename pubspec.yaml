@@ -1,0 +1,22 @@
+name: teleprompter_pro_cursos
+description: Teleprompter app for recording courses with front camera and scrolling script.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ">=2.18.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  camera: ^0.10.0+1
+  path_provider: ^2.0.11
+  path: ^1.8.2
+  permission_handler: ^10.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
